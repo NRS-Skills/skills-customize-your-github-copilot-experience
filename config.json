@@ -91,6 +91,25 @@
           "type": "csv"
         }
       ]
+    },
+    {
+      "id": "testing-fastapi-apis",
+      "title": "Testing FastAPI APIs with pytest",
+      "description": "Write pytest tests for FastAPI task endpoints, including successful responses and error cases",
+      "path": "assignments/testing-fastapi-apis",
+      "dueDate": "2027-01-05",
+      "attachments": [
+        {
+          "name": "FastAPI App",
+          "file": "app.py",
+          "type": "python"
+        },
+        {
+          "name": "Pytest Starter",
+          "file": "test_api.py",
+          "type": "python"
+        }
+      ]
     }
   ]
 }
